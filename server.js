@@ -5,12 +5,15 @@ const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+const IS_VERCEL = Boolean(process.env.VERCEL);
 
 const ROOT_DIR = __dirname;
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
-const STORAGE_DIR = path.join(ROOT_DIR, 'storage');
-const DATA_DIR = path.join(ROOT_DIR, 'data');
+const RUNTIME_BASE_DIR = IS_VERCEL ? '/tmp' : ROOT_DIR;
+const STORAGE_DIR = path.join(RUNTIME_BASE_DIR, 'storage');
+const DATA_DIR = path.join(RUNTIME_BASE_DIR, 'data');
 const META_FILE = path.join(DATA_DIR, 'metadata.json');
+const REPO_META_FILE = path.join(ROOT_DIR, 'data', 'metadata.json');
 
 const ALLOWED_EXTS = new Set([
   '.pdf',
@@ -99,6 +102,18 @@ function initStorageAndMetadata() {
       }
     } catch (_) {
       // Inisialisasi ulang jika file metadata rusak
+    }
+  }
+
+  if (IS_VERCEL && fs.existsSync(REPO_META_FILE)) {
+    try {
+      const repoParsed = JSON.parse(fs.readFileSync(REPO_META_FILE, 'utf8'));
+      if (repoParsed && Array.isArray(repoParsed.buckets)) {
+        fs.writeFileSync(META_FILE, JSON.stringify(repoParsed, null, 2), 'utf8');
+        return repoParsed;
+      }
+    } catch (_) {
+      // Lanjut buat metadata default jika file repo tidak valid
     }
   }
 
@@ -439,6 +454,10 @@ app.use((err, req, res, next) => {
   res.status(400).json({ error: err.message || 'Terjadi kesalahan pada server' });
 });
 
-app.listen(PORT, () => {
-  console.log(`Bucket Storage berjalan di http://localhost:${PORT}`);
-});
+if (!IS_VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Bucket Storage berjalan di http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
