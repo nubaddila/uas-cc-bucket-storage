@@ -1,0 +1,166 @@
+{
+  "buckets": [
+    {
+      "name": "bucket-akademik",
+      "functionDesc": "Penyimpanan data mahasiswa",
+      "folders": [
+        "Data Mahasiswa",
+        "Data Nilai",
+        "Kartu_Rencana_Studi",
+        "Transkrip_Nilai"
+      ],
+      "files": [
+        {
+          "id": "bucket-akademik-Data Mahasiswa-bucket-akademik-dokumen-1.pdf",
+          "name": "bucket-akademik-dokumen-1.pdf",
+          "folder": "Data Mahasiswa",
+          "size": 621,
+          "uploadedAt": "2026-12-17T06:47:03.802Z"
+        },
+        {
+          "id": "bucket-akademik-Data Nilai-bucket-akademik-dokumen-2.docx",
+          "name": "bucket-akademik-dokumen-2.docx",
+          "folder": "Data Nilai",
+          "size": 83,
+          "uploadedAt": "2026-12-17T06:47:03.841Z"
+        },
+        {
+          "id": "bucket-akademik-Kartu_Rencana_Studi-bucket-akademik-dokumen-3.xlsx",
+          "name": "bucket-akademik-dokumen-3.xlsx",
+          "folder": "Kartu_Rencana_Studi",
+          "size": 92,
+          "uploadedAt": "2026-12-17T06:47:03.875Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-dosen",
+      "functionDesc": "Penyimpanan data dosen",
+      "folders": [
+        "Data Dosen",
+        "RPS",
+        "Materi_Pengajaran"
+      ],
+      "files": [
+        {
+          "id": "bucket-dosen-Data Dosen-bucket-dosen-dokumen-1.pdf",
+          "name": "bucket-dosen-dokumen-1.pdf",
+          "folder": "Data Dosen",
+          "size": 615,
+          "uploadedAt": "2026-12-17T06:47:03.910Z"
+        },
+        {
+          "id": "bucket-dosen-RPS-bucket-dosen-dokumen-2.docx",
+          "name": "bucket-dosen-dokumen-2.docx",
+          "folder": "RPS",
+          "size": 70,
+          "uploadedAt": "2026-12-17T06:47:03.942Z"
+        },
+        {
+          "id": "bucket-dosen-Materi_Pengajaran-bucket-dosen-dokumen-3.xlsx",
+          "name": "bucket-dosen-dokumen-3.xlsx",
+          "folder": "Materi_Pengajaran",
+          "size": 84,
+          "uploadedAt": "2026-12-17T06:47:03.972Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-materi",
+      "functionDesc": "Penyimpanan materi perkuliahan",
+      "folders": [
+        "Pertemuan_01_07",
+        "Pertemuan_08_14",
+        "Slide_Presentasi",
+        "Umum"
+      ],
+      "files": [
+        {
+          "id": "bucket-materi-Pertemuan_01_07-bucket-materi-dokumen-1.pdf",
+          "name": "bucket-materi-dokumen-1.pdf",
+          "folder": "Pertemuan_01_07",
+          "size": 617,
+          "uploadedAt": "2026-12-17T06:47:04.011Z"
+        },
+        {
+          "id": "bucket-materi-Pertemuan_08_14-bucket-materi-dokumen-2.docx",
+          "name": "bucket-materi-dokumen-2.docx",
+          "folder": "Pertemuan_08_14",
+          "size": 84,
+          "uploadedAt": "2026-12-17T06:47:04.040Z"
+        },
+        {
+          "id": "bucket-materi-Slide_Presentasi-bucket-materi-dokumen-3.xlsx",
+          "name": "bucket-materi-dokumen-3.xlsx",
+          "folder": "Slide_Presentasi",
+          "size": 85,
+          "uploadedAt": "2026-12-17T06:47:04.073Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-administrasi",
+      "functionDesc": "Dokumen administrasi",
+      "folders": [
+        "Surat_Keputusan",
+        "Berita_Acara",
+        "Keuangan_Fakultas"
+      ],
+      "files": [
+        {
+          "id": "bucket-administrasi-Surat_Keputusan-bucket-administrasi-dokumen-1.pdf",
+          "name": "bucket-administrasi-dokumen-1.pdf",
+          "folder": "Surat_Keputusan",
+          "size": 630,
+          "uploadedAt": "2026-12-17T06:47:04.116Z"
+        },
+        {
+          "id": "bucket-administrasi-Berita_Acara-bucket-administrasi-dokumen-2.docx",
+          "name": "bucket-administrasi-dokumen-2.docx",
+          "folder": "Berita_Acara",
+          "size": 93,
+          "uploadedAt": "2026-12-17T06:47:04.151Z"
+        },
+        {
+          "id": "bucket-administrasi-Keuangan_Fakultas-bucket-administrasi-dokumen-3.xlsx",
+          "name": "bucket-administrasi-dokumen-3.xlsx",
+          "folder": "Keuangan_Fakultas",
+          "size": 98,
+          "uploadedAt": "2026-12-17T06:47:04.187Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-arsip",
+      "functionDesc": "Penyimpanan arsip akademik",
+      "folders": [
+        "Arsip_Wisuda",
+        "Arsip_Akreditasi",
+        "Arsip_Semester_Lalu"
+      ],
+      "files": [
+        {
+          "id": "bucket-arsip-Arsip_Wisuda-bucket-arsip-dokumen-1.pdf",
+          "name": "bucket-arsip-dokumen-1.pdf",
+          "folder": "Arsip_Wisuda",
+          "size": 615,
+          "uploadedAt": "2026-12-17T06:47:04.224Z"
+        },
+        {
+          "id": "bucket-arsip-Arsip_Akreditasi-bucket-arsip-dokumen-2.docx",
+          "name": "bucket-arsip-dokumen-2.docx",
+          "folder": "Arsip_Akreditasi",
+          "size": 83,
+          "uploadedAt": "2026-12-17T06:47:04.254Z"
+        },
+        {
+          "id": "bucket-arsip-Arsip_Semester_Lalu-bucket-arsip-dokumen-3.xlsx",
+          "name": "bucket-arsip-dokumen-3.xlsx",
+          "folder": "Arsip_Semester_Lalu",
+          "size": 86,
+          "uploadedAt": "2026-12-17T06:47:04.382Z"
+        }
+      ]
+    }
+  ]
+}

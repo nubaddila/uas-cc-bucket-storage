@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bucket Storage - Cloud Computing UAS</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Bucket Storage</h2>
+        <button id="btnCreateBucket" class="btn btn-primary btn-block">+ Buat bucket</button>
+      </div>
+      <div id="bucketList" class="bucket-list"></div>
+      <div id="totalUsage" class="sidebar-footer">Total terpakai: 0 B di 0 bucket</div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div>
+          <h1 id="activeBucketTitle">bucket-akademik</h1>
+          <p id="activeBucketDesc" class="subtitle">Penyimpanan data mahasiswa</p>
+        </div>
+        <div class="toolbar">
+          <input
+            id="searchInput"
+            type="search"
+            class="search-box"
+            placeholder="Cari nama file..."
+            aria-label="Cari nama file"
+          />
+          <button id="btnNewFolder" class="btn btn-outline">Folder baru</button>
+          <button id="btnDeleteFolder" class="btn btn-danger-outline hidden">Hapus folder</button>
+          <button id="btnUploadFile" class="btn btn-primary">Unggah file</button>
+          <button id="btnDeleteBucket" class="btn btn-danger-outline">Hapus bucket</button>
+          <input
+            id="fileInput"
+            type="file"
+            multiple
+            accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.mp4,.mov,.webm,.mkv,.avi"
+            hidden
+          />
+        </div>
+      </header>
+
+      <section class="folder-strip">
+        <span class="folder-label">Folder:</span>
+        <div id="folderChips" class="folder-chips"></div>
+      </section>
+
+      <section id="dropZone" class="dropzone">
+        <p id="dropZoneText">Seret file ke sini untuk mengunggah ke bucket-akademik/</p>
+        <small>Format didukung: PDF, DOCX, XLSX, JPG, MP4, MOV, WEBM, MKV</small>
+      </section>
+
+      <section id="statusBanner" class="search-banner hidden"></section>
+
+      <section id="contentArea" class="content-area"></section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
